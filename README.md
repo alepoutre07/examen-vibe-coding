@@ -4,7 +4,7 @@
 
 [Agathe Lepoutre]
 
-**Mon site en ligne** : [https://alepoutre07.github.io/examen/vibe/codinf/]
+**Mon site en ligne** : [https://alepoutre07.github.io/examen-vibe-coding/]
 
 ---
 
