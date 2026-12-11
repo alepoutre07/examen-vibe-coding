@@ -70,3 +70,29 @@ a:focus {
   text-align: center;
   padding: 5px;
 }
+
+.infos {
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  color: #000000;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+}
+
+.infos address {
+  font-style: normal;
+}
+
+.infos a {
+  color: #000000;
+  text-decoration: underline;
+  text-decoration-color: #B6DAEC;
+  text-decoration-thickness: 3px;
+}
+
+.infos a:focus {
+  outline: 3px solid #B6DAEC;
+  outline-offset: 3px;
+}
